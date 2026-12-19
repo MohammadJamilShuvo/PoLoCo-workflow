@@ -1218,7 +1218,7 @@ Contributions, bug reports, and feature requests are welcome. Please open an iss
 
 If you use this workflow, please cite:
 
-> Mohammad Jamil Shuvo *et al.* (2026). **PoLoCo: A reproducible pooled low-coverage workflow for draft genome assembly and allele frequency analysis from ethanol-preserved small non-model invertebrates**. [Journal link pending].
+> Shuvo, M. J., Segelbacher, G., & Geue, J. C. (2026). PoLoCo: a reproducible pooled low-coverage workflow for draft genome assembly and allele frequency analysis from ethanol-preserved small non-model invertebrates. Gigabyte, 2026, gigabyte195-0.
 
 Also cite the core tools used by the workflow:
 
