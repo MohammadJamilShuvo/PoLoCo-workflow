@@ -25,8 +25,7 @@ PoLoCo produces filtered SNP tables and allele-frequency matrices that can be us
 
 The workflow was developed for the *Entomobrya nivalis* case study described in the manuscript:
 
-> **PoLoCo: A reproducible pooled low-coverage workflow for draft genome assembly and allele frequency analysis from ethanol-preserved small non-model invertebrates**  
-> Mohammad Jamil Shuvo, Gernot Segelbacher, Julia C. Geue, [link pending journal publication].
+Shuvo, M. J., Segelbacher, G., & Geue, J. C. (2026). PoLoCo: a reproducible pooled low-coverage workflow for draft genome assembly and allele frequency analysis from ethanol-preserved small non-model invertebrates. Gigabyte, 2026, gigabyte195-0. 
 
 ---
 
